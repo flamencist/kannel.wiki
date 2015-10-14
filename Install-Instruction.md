@@ -28,7 +28,7 @@
 `sudo mkdir /etc/kannel`<br\>
 `sudo vi /etc/kannel/kannel.conf`
 
-8. правим метод convert_addr_from_pdu в  файле/gw/smsc/smsc_smpp.c на строке  347<br\>
+8. правим метод `convert_addr_from_pdu` в  файле `/gw/smsc/smsc_smpp.c` на строке  347<br\>
 компилируем и билдим<br\>
 `sudo make`<br\>
 `sudo make install`
