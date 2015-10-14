@@ -2,9 +2,8 @@
 
 2. скачиваем http://www.kannel.org/download/1.5.0/gateway-1.5.0.tar.gz
  wget http://www.kannel.org/download/1.5.0/gateway-1.5.0.tar.gz
-
-распаковывем архив
-tar -xzf gateway-1.5.0.tar.gz
+ распаковывем архив
+ tar -xzf gateway-1.5.0.tar.gz
 
 3. устанавливаем библиотеки для компиляции и сборки
 sudo apt-get install build-essential
