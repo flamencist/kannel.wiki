@@ -37,4 +37,4 @@ sudo make install
 9. запускаем kannel 
 sudo service kannel start
 
-проверяем http://yourip:13003/cgi-bin/sendsms?user=username&pass=pa$$w0rd&charset=UTF-8&coding=2&to=yourphone65789031&text=text
+10. проверяем http://yourip:13003/cgi-bin/sendsms?user=username&pass=pa$$w0rd&charset=UTF-8&coding=2&to=yourphone65789031&text=text
