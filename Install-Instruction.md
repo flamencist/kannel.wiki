@@ -3,15 +3,15 @@
 2. скачиваем http://www.kannel.org/download/1.5.0/gateway-1.5.0.tar.gz<br\>
  `wget http://www.kannel.org/download/1.5.0/gateway-1.5.0.tar.gz`<br\>
  распаковывем архив<br\>
- `tar -xzf gateway-1.5.0.tar.gz`
+ `tar -xzf gateway-1.5.0.tar.gz` <br\>
+ `cd gateway-1.5.0.tar.gz`
 
 3. устанавливаем библиотеки для компиляции и сборки<br\>
-`sudo apt-get install build-essential`<br\>
-`sudo apt-get install libxml2 libxml2-dev`
+`sudo apt-get install build-essential libxml2 libxml2-dev`
 
 4. конфигурируем сборку <br\>
 `sudo mkdir /usr/local/kannel`<br\>
-`sudo ./configure --prefix=/usr/local/kannel  --–enable-start-stop-daemon`
+`sudo ./configure --prefix=/usr/local/kannel  --enable-start-stop-daemon`
 
 5. компилим и собираем<br\>
 `sudo make`<br\>
