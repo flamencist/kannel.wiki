@@ -4,7 +4,7 @@
  `wget http://www.kannel.org/download/1.5.0/gateway-1.5.0.tar.gz`<br/>
  распаковывем архив<br/>
  `tar -xzf gateway-1.5.0.tar.gz` <br/>
- `cd gateway-1.5.0.tar.gz`
+ `cd gateway-1.5.0`
 
 3. устанавливаем библиотеки для компиляции и сборки<br/>
 `sudo apt-get install build-essential libxml2 libxml2-dev`
