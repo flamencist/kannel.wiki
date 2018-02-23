@@ -1,6 +1,6 @@
 1. скачиваем ubuntu 14.04 - http://releases.ubuntu.com/14.04/
 
-2. скачиваем http://www.kannel.org/download/1.5.0/gateway-1.5.0.tar.gz<br\>
+2. скачиваем http://www.kannel.org/download/1.5.0/gateway-1.5.0.tar.gz <br/>
  `wget http://www.kannel.org/download/1.5.0/gateway-1.5.0.tar.gz`<br\>
  распаковывем архив<br\>
  `tar -xzf gateway-1.5.0.tar.gz` <br\>
